@@ -19,11 +19,11 @@ func formHandler(w http.ResponseWriter, r * http.Request){
 		fmt.Fprintf(w, "Parseforem error: %v", err)
 		return
 	}
-	fmt.Fprint(w , "Form request successful")
+	fmt.Fprint(w , "Form request successful \n")
 	name := r.FormValue("name")
 	address := r.FormValue("Address")
-	fmt.Fprint(w, "name:  \n" + name)
-	fmt.Fprint(w, "address:  \n" + address)
+	fmt.Fprint(w, "name: " + name )
+	fmt.Fprint(w, "address: " + address)
 }
 
 
